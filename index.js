@@ -4,7 +4,7 @@ const divideBtn = document.querySelector('.divideBtn');
 const multiplyBtn = document.querySelector('.multiplyBtn');
 const addBtn = document.querySelector('.addBtn');
 const subtractBtn = document.querySelector('.subtractBtn');
-const numericalBtns = document.querySelectorAll('.digitBtn');
+const buttonsContainer = document.querySelector('.buttons_container');
 const inputArea = document.querySelector("input");
 
 let firstOperand = null, secondOperand = null, operator = "", operatorPos = null;
@@ -15,9 +15,11 @@ in the input text field and store it into firstOperand. Then convert that value 
 2. When the user types in the value for the secondOperand and decides to click the resultButton, calculate the result of firstOperand and secondOperand using the operator variable.
 2.b If the user types in the value for the secondOperand and decides to click an OPERATOR button, store the recent value into secondOperand and calculate the result. Then,
 display the calculated result along iwth the newOperator.
+*/ 
 
-*/
-
+buttonsContainer.addEventListener("click", (event) => {
+    console.log(event.target.textContent);
+});
 
 function divide(){
     getNumber();
