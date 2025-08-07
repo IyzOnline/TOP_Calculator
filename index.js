@@ -18,11 +18,13 @@ display the calculated result along iwth the newOperator.
 */ 
 
 buttonsContainer.addEventListener("click", (event) => {
-    if(clearAfterNewInput){
-        inputArea.value = "";
-        clearAfterNewInput = false;
+    if(event.target.classList.contains('digitBtn')){
+        if(clearAfterNewInput){
+            inputArea.value = "";
+            clearAfterNewInput = false;
+        }
+        inputArea.value += event.target.textContent;  
     }
-    if(event.target.classList.contains('digitBtn')) inputArea.value += event.target.textContent;
 });
 
 function divide(){
@@ -30,7 +32,7 @@ function divide(){
     if (secondOperand) {
         operate();
     }
-
+    clearAfterNewInput = false;
     inputArea.value += "÷";
     operator = "÷";
     operatorPos = inputArea.value.length - 1; 
@@ -41,7 +43,7 @@ function multiply(){
     if (secondOperand) {
         operate();
     }
-
+    clearAfterNewInput = false;
     inputArea.value += "*";
     operator = "*";
     operatorPos = inputArea.value.length - 1; 
@@ -52,7 +54,7 @@ function subtract(){
     if (secondOperand) {
         operate();
     }
-
+    clearAfterNewInput = false;
     inputArea.value += "-";
     operator = "-";
     operatorPos = inputArea.value.length - 1; 
@@ -63,19 +65,20 @@ function add(){
     if (secondOperand) {
         operate();
     }
-
+    clearAfterNewInput = false;
     inputArea.value += "+";
     operator = "+";
     operatorPos = inputArea.value.length - 1; 
 }
 
-function operate(){
-    let result = 0;
+function operate(clearing = false){
+    clearAfterNewInput = clearing;
 
     if(!secondOperand && operator){
         getNumber();
-        clearAfterNewInput = true;
     }
+    
+    let result = 0;
 
     if (!firstOperand && inputArea.value) {
         return;
@@ -137,5 +140,5 @@ divideBtn.addEventListener("click", divide);
 multiplyBtn.addEventListener("click", multiply);
 subtractBtn.addEventListener("click", subtract);
 addBtn.addEventListener("click", add);
-resultBtn.addEventListener("click", operate);
+resultBtn.addEventListener("click", () => operate(true));
 clearBtn.addEventListener("click", clear);
