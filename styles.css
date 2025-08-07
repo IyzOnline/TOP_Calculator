@@ -5,7 +5,7 @@
 .container{
     box-sizing: border-box;
     width: 35rem;
-    height: 64rem;
+    height: 67rem;
     background-color: #282828;
     border-radius: 0.5rem;
     box-shadow: 0rem 0.2rem 1rem rgba(0, 0, 0, 0.335);
@@ -27,6 +27,7 @@ input{
     border: none;
     outline: none;
     font-size: 4rem;
+    padding: 1rem;
 }
 
 .buttons_container{
@@ -73,7 +74,6 @@ button:active{
 }
 
 .resultBtn{
-    flex-grow: 2;
     background-color:#00897b;
 }
 
