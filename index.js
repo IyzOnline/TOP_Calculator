@@ -97,10 +97,17 @@ function operate(){
         result = (firstOperand - secondOperand).toFixed(2);
         break;
         case '+':
-        result = (firstOperand + secondOperand).toFixed(2);
+        result = (firstOperand + secondOperand);
         break;
     }
 
+    // console.log(firstOperand);
+    // console.log(operator)
+    // console.log(secondOperand);
+    // console.log(result);
+
+    firstOperand = result;
+    secondOperand = null;
     inputArea.value = result;
 }
 
