@@ -9,17 +9,22 @@
     background-color: #282828;
     border-radius: 0.5rem;
     box-shadow: 0rem 0.2rem 1rem rgba(0, 0, 0, 0.335);
-    text-align: center; 
+    text-align: center;
+    padding-top: 0.05rem;
 }
 
 .history_container{
     box-sizing: border-box;
+    background-color: 	#2f2f2f;
     height: 30%
 }
 
 input{
+    background-color: 	#363636;
     box-sizing: border-box;
     width: 100%;
+    border: none;
+    outline: none;
 }
 
 .buttons_container{
