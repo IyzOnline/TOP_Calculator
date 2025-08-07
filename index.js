@@ -23,7 +23,17 @@ function add(){
 
 }
 
+function calculate(){
+
+}
+
+function clear(){
+
+}
+
 divideBtn.addEventListener("click", divide);
 multiplyBtn.addEventListener("click", multiply);
 subtractBtn.addEventListener("click", subtract);
 addBtn.addEventListener("click", add);
+resultBtn.addEventListener("click", calculate);
+clearBtn.addEventListener("click", clear);
