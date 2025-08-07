@@ -68,6 +68,19 @@ function add(){
 function operate(){
     const result = 0;
 
+    if (!firstOperand && inputArea.value) {
+        return;
+    } else if (!secondOperand) {
+        clear();
+        inputArea.value = "malformed expression";
+    }
+
+    if (secondOperand === 0 && operand === "÷") {
+        clear();
+        inputArea.value = "undefined";
+        return;
+    }
+
     switch (operator) {
         case '÷':
         result = (firstOperand/secondOperand).toFixed(2);
@@ -81,6 +94,8 @@ function operate(){
         case '+':
         result = (firstOperand + secondOperand).toFixed(2);
         break;
+        default:
+        
     }
 
     inputArea.value = result;
