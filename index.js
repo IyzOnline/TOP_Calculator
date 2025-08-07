@@ -6,7 +6,11 @@ const addBtn = document.querySelector('.addBtn');
 const subtractBtn = document.querySelector('.subtractBtn');
 const numericalBtns = document.querySelectorAll('.digitBtn');
 
-function add(){
+function divide(){
+    
+}
+
+function multiply(){
 
 }
 
@@ -14,10 +18,11 @@ function subtract(){
 
 }
 
-function multiply(){
+function add(){
 
 }
 
-function divide(){
-    
-}
+divideBtn.addEventListener("click", divide);
+multiplyBtn.addEventListener("click", multiply);
+subtractBtn.addEventListener("click", subtract);
+addBtn.addEventListener("click", add);
