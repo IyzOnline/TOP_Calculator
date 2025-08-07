@@ -5,6 +5,7 @@ const multiplyBtn = document.querySelector('.multiplyBtn');
 const addBtn = document.querySelector('.addBtn');
 const subtractBtn = document.querySelector('.subtractBtn');
 const numericalBtns = document.querySelectorAll('.digitBtn');
+const inputArea = document.querySelector("input");
 
 function divide(){
     
