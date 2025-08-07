@@ -1,0 +1,33 @@
+*{
+    color:white;
+}
+
+.container{
+    box-sizing: border-box;
+    width: 16rem;
+    height: 32rem;
+    background-color: #282828;
+    border-radius: 0.5rem;
+    box-shadow: 0rem 0.2rem 1rem rgba(0, 0, 0, 0.335);
+    text-align: center; 
+}
+
+.history_container{
+    box-sizing: border-box;
+    height: 30%
+}
+
+input{
+    box-sizing: border-box;
+    width: 100%;
+}
+
+.buttons_container{
+    display: flex;
+    flex-wrap: wrap;
+    padding: 0.2rem;
+}
+
+.resultBtn{
+    flex-grow: 2;
+}
