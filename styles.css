@@ -5,12 +5,13 @@
 .container{
     box-sizing: border-box;
     width: 35rem;
-    height: 60rem;
+    height: 64rem;
     background-color: #282828;
     border-radius: 0.5rem;
     box-shadow: 0rem 0.2rem 1rem rgba(0, 0, 0, 0.335);
     text-align: center;
     padding-top: 0.05rem;
+    font-family: Roboto;
 }
 
 .history_container{
@@ -25,6 +26,7 @@ input{
     width: 100%;
     border: none;
     outline: none;
+    font-size: 4rem;
 }
 
 .buttons_container{
@@ -43,6 +45,7 @@ button{
     background-color: #474747;
     transition: background-color 0.1s ease-out;
     font-size: 4rem;
+    font-family: Roboto;
 }
 
 button:hover{
