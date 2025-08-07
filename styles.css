@@ -21,7 +21,7 @@
 }
 
 input{
-    background-color: 	#363636;
+    background-color: #363636;
     box-sizing: border-box;
     width: 100%;
     border: none;
@@ -54,6 +54,22 @@ button:hover{
 
 button:active{
     background-color: #474747;
+}
+
+.operatorBtn{
+    background-color: #363636;
+}
+
+.operatorBtn:hover{
+    background-color: #424242;
+}
+
+.operatorBtn:active{
+    background-color: #363636;
+}
+
+.operatorBtn.multiply{
+    padding-top: 1.3rem;
 }
 
 .resultBtn{
