@@ -7,6 +7,8 @@ const subtractBtn = document.querySelector('.subtractBtn');
 const numericalBtns = document.querySelectorAll('.digitBtn');
 const inputArea = document.querySelector("input");
 
+let firstOperand, secondOperand, result;
+
 function divide(){
     
 }
@@ -23,7 +25,7 @@ function add(){
 
 }
 
-function calculate(){
+function operate(){
 
 }
 
@@ -35,5 +37,5 @@ divideBtn.addEventListener("click", divide);
 multiplyBtn.addEventListener("click", multiply);
 subtractBtn.addEventListener("click", subtract);
 addBtn.addEventListener("click", add);
-resultBtn.addEventListener("click", calculate);
+resultBtn.addEventListener("click", operate);
 clearBtn.addEventListener("click", clear);
