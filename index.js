@@ -7,7 +7,7 @@ const subtractBtn = document.querySelector('.subtractBtn');
 const numericalBtns = document.querySelectorAll('.digitBtn');
 const inputArea = document.querySelector("input");
 
-let firstOperand, secondOperand, operator, operatorPos = 0, result;
+let firstOperand, secondOperand, operator, operatorPos = 0;
 
 /* Here is the idea for the calculator:
 1. When the user clicks an OPERATOR button, take the value that the user has inputted and update operatorPos with the index of where the operator was put
@@ -20,7 +20,13 @@ display the calculated result along iwth the newOperator.
 
 
 function divide(){
-
+    getNumber();
+    if (secondOperand) {
+        operate();
+    }
+    inputArea.value += "÷";
+    operator = "÷";
+    operatorPos = inputArea.value.length - 1; 
 }
 
 function multiply(){
@@ -36,7 +42,24 @@ function add(){
 }
 
 function operate(){
+    const result = 0;
 
+    switch (operator) {
+        case '÷':
+        result = (firstOperand/secondOperand).toFixed(2);
+        break;
+        case '*':
+        result = (firstOperand * secondOperand).toFixed(2);
+        break;
+        case '-':
+        result = (firstOperand - secondOperand).toFixed(2);
+        break;
+        case '+':
+        result = (firstOperand + secondOperand).toFixed(2);
+        break;
+    }
+
+    inputArea.value = result;
 }
 
 function clear(){
