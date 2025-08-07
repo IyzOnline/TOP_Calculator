@@ -17,7 +17,12 @@
 .history_container{
     box-sizing: border-box;
     background-color: #2f2f2f;
-    height: 30%
+    height: 30%;
+    padding: 1rem;
+    overflow: scroll;
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+    scrollbar-color: #474747 rgba(0, 0, 0, 0);
 }
 
 input{
@@ -69,7 +74,7 @@ button:active{
     background-color: #363636;
 }
 
-.operatorBtn.multiply{
+.operatorBtn.multiplyBtn{
     padding-top: 1.3rem;
 }
 
